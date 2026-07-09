@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HYDRA VR — Virtual Reality</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="bg-decor" aria-hidden="true">
+    <svg class="bg-decor__lines" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+      <path d="M720 450 Q400 200 200 400" fill="none" stroke="url(#lineGrad)" stroke-width="1"/>
+      <path d="M720 450 Q1040 200 1240 400" fill="none" stroke="url(#lineGrad)" stroke-width="1"/>
+      <path d="M720 450 Q500 700 300 800" fill="none" stroke="url(#lineGrad)" stroke-width="1"/>
+      <path d="M720 450 Q940 700 1140 800" fill="none" stroke="url(#lineGrad)" stroke-width="1"/>
+      <defs>
+        <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+          <stop offset="0%" stop-color="#8176AF" stop-opacity="0"/>
+          <stop offset="50%" stop-color="#C0B7E8" stop-opacity="0.6"/>
+          <stop offset="100%" stop-color="#8176AF" stop-opacity="0"/>
+        </linearGradient>
+      </defs>
+    </svg>
+  </div>
+
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#" class="logo">
+        <img class="logo__icon" src="assets/images/Frame.png">
+        <img class="logo__text" src="assets/images/Group.png">
+      </a>
+
+      <nav class="nav" id="nav">
+        <ul class="nav__list">
+          <li><a href="#about" class="nav__link">ABOUT</a></li>
+          <li><a href="#services" class="nav__link">SERVICES</a></li>
+          <li><a href="#technologies" class="nav__link">TECHNOLOGIES</a></li>
+          <li><a href="#how-to" class="nav__link">HOW TO</a></li>
+        </ul>
+        <div class="nav__buttons">
+          <a href="#contact" class="btn btn--outline">CONTACT US</a>
+          <a href="#join" class="btn btn--gradient">JOIN HYDRA</a>
+        </div>
+      </nav>
+
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <h1 class="hero__title">
+            <span class="text-accent">Dive Into The Depths</span>
+            Of <span class="text-accent">Virtual Reality</span>
+          </h1>
+          <p class="hero__text">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore nisl tincidunt eget. Lectus a id sollicitudin vitae sociis.
+          </p>
+          <a href="#join" class="btn btn--gradient btn--arrow">
+            BUILD YOUR WORLD
+            <svg width="20" height="10" viewBox="0 0 20 10" fill="none" aria-hidden="true">
+              <path d="M0 5H18M18 5L14 1M18 5L14 9" stroke="currentColor" stroke-width="1.5"/>
+            </svg>
+          </a>
+        </div>
+        <div class="hero__image-wrap">
+          <div class="hero__image">
+            <img src="assets/images/Mask group.png" alt="Person wearing VR headset">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Info Bar -->
+    <section class="info-bar">
+      <div class="container">
+        <div class="info-bar__slider" id="infoSlider">
+          <button class="slider-btn slider-btn--prev" data-slider="info" aria-label="Previous">
+            <svg width="8" height="14" viewBox="0 0 8 14"><path d="M7 1L1 7L7 13" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+          </button>
+          <div class="info-bar__track">
+            <div class="info-bar__items">
+              <div class="info-bar__item active">
+                <div class="info-bar__icon">
+                  <svg width="24" height="29" viewBox="0 0 24 29" fill="none"><path d="M12 0C5.4 0 0 5.4 0 12c0 9 12 17 12 17s12-8 12-17c0-6.6-5.4-12-12-12z" fill="url(#iconGrad)"/><circle cx="12" cy="12" r="4" fill="#211E2E"/></svg>
+                </div>
+                <div class="info-bar__text">
+                  <strong>Pay Us A Visit</strong>
+                  <span>Union St, Seattle, WA 98101, United States</span>
+                </div>
+              </div>
+              <div class="info-bar__item">
+                <div class="info-bar__icon">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z" stroke="url(#iconGrad2)" stroke-width="2"/></svg>
+                </div>
+                <div class="info-bar__text">
+                  <strong>Give Us A Call</strong>
+                  <span>(110) 1111-1010</span>
+                </div>
+              </div>
+              <div class="info-bar__item">
+                <div class="info-bar__icon">
+                  <svg width="24" height="19" viewBox="0 0 24 19" fill="none"><rect x="1" y="1" width="22" height="17" rx="2" stroke="url(#iconGrad3)" stroke-width="2"/><path d="M1 4l11 7 11-7" stroke="url(#iconGrad3)" stroke-width="2"/></svg>
+                </div>
+                <div class="info-bar__text">
+                  <strong>Send Us A Message</strong>
+                  <span>Contact@HydraVTech.com</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <button class="slider-btn slider-btn--next" data-slider="info" aria-label="Next">
+            <svg width="8" height="14" viewBox="0 0 8 14"><path d="M1 1L7 7L1 13" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+          </button>
+        </div>
+        <div class="info-bar__desktop">
+          <div class="info-bar__item">
+            <div class="info-bar__icon">
+              <svg width="24" height="29" viewBox="0 0 24 29" fill="none"><path d="M12 0C5.4 0 0 5.4 0 12c0 9 12 17 12 17s12-8 12-17c0-6.6-5.4-12-12-12z" fill="url(#iconGrad)"/><circle cx="12" cy="12" r="4" fill="#211E2E"/></svg>
+            </div>
+            <div class="info-bar__text">
+              <strong>Pay Us A Visit</strong>
+              <span>Union St, Seattle, WA 98101, United States</span>
+            </div>
+          </div>
+          <div class="info-bar__divider"></div>
+          <div class="info-bar__item">
+            <div class="info-bar__icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z" stroke="url(#iconGrad2)" stroke-width="2"/></svg>
+            </div>
+            <div class="info-bar__text">
+              <strong>Give Us A Call</strong>
+              <span>(110) 1111-1010</span>
+            </div>
+          </div>
+          <div class="info-bar__divider"></div>
+          <div class="info-bar__item">
+            <div class="info-bar__icon">
+              <svg width="24" height="19" viewBox="0 0 24 19" fill="none"><rect x="1" y="1" width="22" height="17" rx="2" stroke="url(#iconGrad3)" stroke-width="2"/><path d="M1 4l11 7 11-7" stroke="url(#iconGrad3)" stroke-width="2"/></svg>
+            </div>
+            <div class="info-bar__text">
+              <strong>Send Us A Message</strong>
+              <span>Contact@HydraVTech.com</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <svg width="0" height="0" aria-hidden="true">
+        <defs>
+          <linearGradient id="iconGrad" x1="0" y1="0" x2="24" y2="29"><stop stop-color="#C0B7E8"/><stop offset="1" stop-color="#8176AF"/></linearGradient>
+          <linearGradient id="iconGrad2" x1="0" y1="0" x2="24" y2="24"><stop stop-color="#C0B7E8"/><stop offset="1" stop-color="#8176AF"/></linearGradient>
+          <linearGradient id="iconGrad3" x1="0" y1="0" x2="24" y2="19"><stop stop-color="#C0B7E8"/><stop offset="1" stop-color="#8176AF"/></linearGradient>
+        </defs>
+      </svg>
+    </section>
+
+    <!-- Introduction -->
+    <section class="intro" id="about">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header__left">
+            <h2 class="section-title">INTRODUCTION<br>TO HYDRA VR</h2>
+            <div class="section-arrow">
+              <span class="section-arrow__line"></span>
+              <svg width="10" height="18" viewBox="0 0 10 18"><path d="M1 1L9 9L1 17" stroke="#C0B7E8" stroke-width="2" fill="none"/></svg>
+            </div>
+          </div>
+          <p class="section-header__text">
+            Vitae sapien pellentesque habitant morbi tristique senectus et netus et. Feugiat nibh sed pulvinar proin gravida hendrerit lectus. Mi sit amet mauris commodo quis imperdiet massa tincidunt nunc. Viverra justo nec ultrices dui. Tristique senectus et netus et malesuada fames ac turpis egestas. Nunc eget lorem dolor sed viverra ipsum at. Amet purus gravida quis blandit. Duis convallis convallis tellus id interdum velit laoreet.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="about">
+      <div class="container about__inner">
+        <div class="about__image">
+          <img src="assets/images/Mask group (1).png" alt="VR experience with colorful lighting">
+        </div>
+        <div class="about__content">
+          <h2 class="section-title section-title--left">ABOUT HYDRA VR</h2>
+          <p class="about__text">
+            Eget quis mi enim, leo lacinia pharetra, semper. Eget in volutpat mollis at volutpat lectus velit, sed auctor porttitor fames. Eget quis mi enim, leo lacinia pharetra, semper. Eget in volutpat mollis at volutpat lectus velit, sed auctor porttitor fames.
+          </p>
+          <p class="about__text">
+            Eget quis mi enim, leo lacinia pharetra, semper. Eget in volutpat mollis at volutpat lectus velit, sed auctor porttitor fames. Eget quis mi enim, leo lacinia pharetra, semper.
+          </p>
+          <a href="#join" class="btn btn--gradient">LET'S GET IN TOUCH</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="services" id="services">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header__left">
+            <h2 class="section-title">WHY BUILD<br>WITH HYDRA?</h2>
+            <div class="section-arrow">
+              <span class="section-arrow__line"></span>
+              <svg width="10" height="18" viewBox="0 0 10 18"><path d="M1 1L9 9L1 17" stroke="#C0B7E8" stroke-width="2" fill="none"/></svg>
+            </div>
+          </div>
+          <p class="section-header__text">
+            Vitae sapien pellentesque habitant morbi tristique senectus et netus et. Feugiat nibh sed pulvinar proin gravida hendrerit lectus. Mi sit amet mauris commodo quis imperdiet massa tincidunt nunc. Viverra justo nec ultrices dui.
+          </p>
+        </div>
+
+        <div class="services__slider-wrap">
+          <button class="slider-btn slider-btn--prev services__nav" data-slider="services" aria-label="Previous service">
+            <svg width="8" height="14" viewBox="0 0 8 14"><path d="M7 1L1 7L7 13" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+          </button>
+          <div class="services__track" id="servicesSlider">
+            <div class="services__cards">
+              <article class="service-card">
+                <div class="service-card__image">
+                  <img src="assets/images/Mask group (2).png" alt="VR Simulation">
+                </div>
+                <h3 class="service-card__title">SIMULATION</h3>
+                <p class="service-card__text">Vitae sapien pellentesque habitant morbi nunc. Viverra justo nec ultrices dui. In ornare lectus sit amet.</p>
+                <a href="#" class="btn btn--gradient btn--sm">TRY IT NOW</a>
+              </article>
+              <article class="service-card">
+                <div class="service-card__image">
+                  <img src="assets/images/Mask group (3).png" alt="VR Education">
+                </div>
+                <h3 class="service-card__title">EDUCATION</h3>
+                <p class="service-card__text">Vitae sapien pellentesque habitant morbi nunc. Viverra justo nec ultrices dui. In ornare lectus sit amet.</p>
+                <a href="#" class="btn btn--gradient btn--sm">TRY IT NOW</a>
+              </article>
+              <article class="service-card">
+                <div class="service-card__image">
+                  <img src="assets/images/Mask group (4).png" alt="VR Self-Care">
+                </div>
+                <h3 class="service-card__title">SELF-CARE</h3>
+                <p class="service-card__text">Vitae sapien pellentesque habitant morbi nunc. Viverra justo nec ultrices dui. In ornare lectus sit amet.</p>
+                <a href="#" class="btn btn--gradient btn--sm">TRY IT NOW</a>
+              </article>
+              <article class="service-card">
+                <div class="service-card__image">
+                  <img src="assets/images/Mask group (5).png" alt="VR Outdoor">
+                </div>
+                <h3 class="service-card__title">OUTDOOR</h3>
+                <p class="service-card__text">Vitae sapien pellentesque habitant morbi nunc. Viverra justo nec ultrices dui. In ornare lectus sit amet.</p>
+                <a href="#" class="btn btn--gradient btn--sm">TRY IT NOW</a>
+              </article>
+            </div>
+          </div>
+          <button class="slider-btn slider-btn--next services__nav" data-slider="services" aria-label="Next service">
+            <svg width="8" height="14" viewBox="0 0 8 14"><path d="M1 1L7 7L1 13" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technologies -->
+    <section class="technologies" id="technologies">
+      <div class="container">
+        <div class="tech-banner">
+          <img src="https://images.unsplash.com/photo-1617802690992-15d93263d13e?w=1311&h=447&fit=crop" alt="" class="tech-banner__bg">
+          <div class="tech-banner__overlay"></div>
+          <h2 class="tech-banner__title">TECHNOLOGIES &amp; HARDWARE USED BY HYDRA VR.</h2>
+          <button class="tech-banner__scroll" aria-label="Scroll to logos">
+            <svg width="14" height="8" viewBox="0 0 14 8"><path d="M1 1L7 7L13 1" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+          </button>
+        </div>
+
+        <div class="tech-logos">
+          <button class="slider-btn slider-btn--prev tech-logos__nav" data-slider="logos" aria-label="Previous logo">
+            <svg width="8" height="14" viewBox="0 0 8 14"><path d="M7 1L1 7L7 13" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+          </button>
+          <div class="tech-logos__track" id="logosSlider">
+            <div class="tech-logos__items">
+              <div class="tech-logos__item active">
+                <img class="tech-logo tech-logo--unreal" src="assets/images/Hydra-Tech1 1.png">
+              </div>
+              <div class="tech-logos__item">
+                <img class="tech-logo tech-logo--unreal" src="assets/images/Hydra-Tech2 1.png">
+              </div>
+              <div class="tech-logos__item">
+                <img class="tech-logo tech-logo--unreal" src="assets/images/Hydra-Tech3 1.png">
+              </div>
+              <div class="tech-logos__item">
+                <img class="tech-logo tech-logo--unreal" src="assets/images/Hydra-Tech4 1.png">
+              </div>
+            </div>
+          </div>
+          <button class="slider-btn slider-btn--next tech-logos__nav" data-slider="logos" aria-label="Next logo">
+            <svg width="8" height="14" viewBox="0 0 8 14"><path d="M1 1L7 7L1 13" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- How We Build -->
+    <section class="process" id="how-to">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header__left">
+            <h2 class="section-title">HOW WE BUILD<br>WITH HYDRA VR?</h2>
+            <div class="section-arrow">
+              <span class="section-arrow__line"></span>
+              <svg width="10" height="18" viewBox="0 0 10 18"><path d="M1 1L9 9L1 17" stroke="#C0B7E8" stroke-width="2" fill="none"/></svg>
+            </div>
+          </div>
+          <p class="section-header__text">
+            Vitae sapien pellentesque habitant morbi tristique senectus et netus et. Feugiat nibh sed pulvinar proin gravida hendrerit lectus. Mi sit amet mauris commodo quis imperdiet massa tincidunt nunc. Viverra justo nec ultrices dui.
+          </p>
+        </div>
+
+        <div class="process__slider-wrap">
+          <button class="slider-btn slider-btn--prev process__nav" data-slider="process" aria-label="Previous step">
+            <svg width="8" height="14" viewBox="0 0 8 14"><path d="M7 1L1 7L7 13" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+          </button>
+          <div class="process__track" id="processSlider">
+            <div class="process__steps">
+              <div class="process-step active">
+                <div class="process-step__circle">01</div>
+                <p class="process-step__label">
+                  3D Conception &amp; Design
+                  <svg width="8" height="14" viewBox="0 0 8 14"><path d="M1 1L7 7L1 13" stroke="#C0B7E8" stroke-width="1.5" fill="none"/></svg>
+                </p>
+              </div>
+              <div class="process-step">
+                <div class="process-step__circle">02</div>
+                <p class="process-step__label">
+                  Interaction Design
+                  <svg width="8" height="14" viewBox="0 0 8 14"><path d="M1 1L7 7L1 13" stroke="#C0B7E8" stroke-width="1.5" fill="none"/></svg>
+                </p>
+              </div>
+              <div class="process-step">
+                <div class="process-step__circle">03</div>
+                <p class="process-step__label">
+                  VR World User Testing
+                  <svg width="8" height="14" viewBox="0 0 8 14"><path d="M1 1L7 7L1 13" stroke="#C0B7E8" stroke-width="1.5" fill="none"/></svg>
+                </p>
+              </div>
+              <div class="process-step">
+                <div class="process-step__circle">04</div>
+                <p class="process-step__label">
+                  Hydra VR Deploy
+                  <svg width="8" height="14" viewBox="0 0 8 14"><path d="M1 1L7 7L1 13" stroke="#C0B7E8" stroke-width="1.5" fill="none"/></svg>
+                </p>
+              </div>
+            </div>
+            <svg class="process__wave" viewBox="0 0 900 80" preserveAspectRatio="none" aria-hidden="true">
+              <path d="M0 40 Q112 10 225 40 T450 40 T675 40 T900 40" fill="none" stroke="#8176AF" stroke-width="1" opacity="0.5"/>
+            </svg>
+          </div>
+          <button class="slider-btn slider-btn--next process__nav" data-slider="process" aria-label="Next step">
+            <svg width="8" height="14" viewBox="0 0 8 14"><path d="M1 1L7 7L1 13" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section class="join" id="join">
+      <div class="container">
+        <div class="join__box" id="contact">
+          <h2 class="join__title">JOIN HYDRA</h2>
+          <p class="join__subtitle">Let's Build Your VR Experience</p>
+          <form class="join__form" id="contactForm">
+            <div class="join__row">
+              <input type="text" name="firstName" placeholder="First Name" required>
+              <input type="text" name="lastName" placeholder="Last Name" required>
+            </div>
+            <div class="join__row">
+              <input type="email" name="email" placeholder="Email" required>
+              <input type="tel" name="phone" placeholder="Phone Number">
+            </div>
+            <input type="text" name="subject" placeholder="Subject">
+            <textarea name="message" placeholder="Tell Us Something..." rows="5"></textarea>
+            <button type="submit" class="btn btn--gradient btn--wide">SEND TO HYDRA</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <a href="#" class="logo logo--footer">
+          <img class="logo__icon" src="assets/images/Frame.png">
+          <img class="logo__text" src="assets/images/Group.png">
+        </a>
+
+        <nav class="footer__nav">
+          <ul>
+            <li><a href="#about">ABOUT</a></li>
+            <li><a href="#services">SERVICES</a></li>
+            <li><a href="#technologies">TECHNOLOGIES</a></li>
+            <li><a href="#how-to">HOW TO</a></li>
+          </ul>
+          <ul>
+            <li><a href="#">F.A.Q</a></li>
+            <li><a href="#">SITEMAP</a></li>
+            <li><a href="#">CONDITIONS</a></li>
+            <li><a href="#">LICENSES</a></li>
+          </ul>
+        </nav>
+
+        <!-- <div class="footer__social">
+          <span class="footer__social-title">SOCIALIZE WITH HYDRA</span>
+          <div class="footer__icons">
+            <a href="#" class="social-icon" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+            </a>
+            <a href="#" class="social-icon" aria-label="Twitter">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg>
+            </a>
+            <a href="#" class="social-icon" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+            </a>
+            <a href="#" class="social-icon" aria-label="YouTube">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 00-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 00-1.94 2A29 29 0 001 11.75a29 29 0 00.46 5.33A2.78 2.78 0 003.4 19.1c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 001.94-2 29 29 0 00.46-5.25 29 29 0 00-.46-5.43z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02" fill="#211E2E"/></svg>
+            </a>
+            <a href="#" class="social-icon" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
+            </a>
+            <a href="#" class="social-icon" aria-label="Pinterest">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.08 3.16 9.43 7.62 11.17-.1-.94-.2-2.38.04-3.4.22-.94 1.42-6.02 1.42-6.02s-.36-.72-.36-1.78c0-1.67.97-2.91 2.17-2.91 1.02 0 1.52.77 1.52 1.69 0 1.03-.66 2.57-.99 3.99-.28 1.2.6 2.17 1.77 2.17 2.13 0 3.76-2.24 3.76-5.48 0-2.87-2.06-4.87-5.01-4.87-3.41 0-5.41 2.56-5.41 5.21 0 1.03.4 2.14.89 2.74a.36.36 0 01.08.34l-.33 1.36c-.05.2-.16.25-.37.15-1.37-.64-2.23-2.64-2.23-4.26 0-3.47 2.52-6.66 7.28-6.66 3.82 0 6.79 2.72 6.79 6.36 0 3.8-2.4 6.86-5.73 6.86-1.12 0-2.17-.58-2.53-1.27l-.69 2.63c-.25.97-.93 2.18-1.38 2.92 1.04.32 2.14.49 3.28.49 6.63 0 12-5.37 12-12S18.63 0 12 0z"/></svg>
+            </a>
+          </div>
+          <a href="#join" class="btn btn--gradient">BUILD YOUR WORLD</a>
+        </div> -->
+      </div>
+
+      <div class="footer__bottom">
+        <p>2026 © HYDRA LANDING PAGE - BY ZINNDESIGN - ALL RIGHTS RESERVED</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
